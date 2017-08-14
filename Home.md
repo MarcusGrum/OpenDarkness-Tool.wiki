@@ -103,6 +103,12 @@ i.	Just follow your installation routine, like the ‘APT’-repository: https:/
 *	Clone this repository to your file system with 
 `Git clone https://github.com/MarcusGrum/OpenDarkness-Tool.git`
 
+*	Create database with help of sql dump
+`opendarkness_db.sql`
+
+*	Modify connections in configuration files
+`odconfig.ini`
+
 * Last but not least:
 Use ‘pip’ to install all the requirements, hence packages, for your Python to be able to run the code and use it.
 Just execute the following command inside the terminal/command line:
