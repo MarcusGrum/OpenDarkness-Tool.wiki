@@ -23,8 +23,7 @@ So far, the OpenDarknessTool provides the following:
 *    Company specific determination of proximity, formalization and risk tendency
 *    Project specific determination of chances, risks and derivation of optimization possibilities
 *    Project specific determination of chance improvement evaluations and risk improvement evaluations
-*    Project specific graphical visualization
-    +    (1 risk tendency, 1 cooperation type, 6 matrices, 6 benchmarking, 8 Ranking visualizations)
+*    Project specific graphical visualization (1 risk tendency, 1 cooperation type, 6 matrices, 6 benchmarking, 8 Ranking visualizations)
 *    Creation of rankings of project opening variations
 *    Open Project benchmarkings
 *    PDF export of evaluations, graphics and data
