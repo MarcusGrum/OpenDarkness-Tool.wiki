@@ -40,11 +40,12 @@ Python-packages:
 ### Linux:
 1.	Python:
     +	HTML resource: not need, comes with Linux already, use terminal for further operations:
-i.	Check Python installation (in terminal): $ python --version
-ii.	If it is above 2.7.9, you are good. Pip is already installed
-iii.	If you are below 2.7.9 you have to update to a newer version:
-        *	Remove the old one: $ sudo apt-get remove python2.”your version in here”
-        *	Install the new one: $ sudo apt-get install python2.7 
+
+        - 	Check Python installation (in terminal): $ python --version
+        - 	If it is above 2.7.9, you are good. Pip is already installed
+        - 	If you are below 2.7.9 you have to update to a newer version:
+            *	Remove the old one: $ sudo apt-get remove python2.”your version in here”
+            *	Install the new one: $ sudo apt-get install python2.7 
 2.	Pip:
     +	HTML resource: see 1. Python ☺
 3.	MySQL:
@@ -65,7 +66,8 @@ i.	Just follow your installation routine, like the ‘APT’-repository: https:/
 4.	Git:
     +	HTML resource: https://git-scm.com/downloads 
 ### The CODE:
-    +	Git clone https://github.com/MarcusGrum/OpenDarkness-Tool.git
+*	Clone this repository to your file system with 
+`Git clone https://github.com/MarcusGrum/OpenDarkness-Tool.git`
 
 * Last but not least:
 Use ‘pip’ to install all the requirements, hence packages, for your Python to be able to run the code and use it.
