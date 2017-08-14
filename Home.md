@@ -1,6 +1,6 @@
 Welcome to the OpenDarkness-Tool wiki!
 
-Installation
+# Installation
 
 First of all: We need to check a few things in advance!
 Some developers might have them already, but here is a list of things you will need to be able to play with and improve the software/tool.
