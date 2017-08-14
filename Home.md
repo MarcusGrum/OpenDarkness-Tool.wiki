@@ -9,8 +9,8 @@ During the installation process, you will have to ‘clone’ this repository in
 
 ## Dependencies:
 * Which “Python” do you need?
-    ** * •	Python 2.7 (NOT Python 3.??)  
-        *o	The code is written in Python 2.7. If you want to use 3.?? You’ll need to parse the code, though.
+    +•	Python 2.7 (NOT Python 3.??)  
+        -o	The code is written in Python 2.7. If you want to use 3.?? You’ll need to parse the code, though.
         *o	‘pip’ should be install at the same time (included in newer versions of Python). You’ll need it to install some packages with the help of ‘pip’later.
 Python-packages:
         *o	Just use the requirements.txt to install all the needed stuff.
