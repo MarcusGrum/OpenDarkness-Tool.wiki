@@ -1,5 +1,40 @@
 Welcome to the OpenDarkness-Tool wiki!
 
+# Short Description
+
+SME are lacking in knowledge, overview and systematic approach to recognize and trade-off chances and risks of an open innovation project. Hence, especially SME are challenged with lots of burdens. Those have to be known, their influence on the project success evaluated, and correctly treaded in order to be strong in innovation. A missing methodological approach leads to the following negative: 
+
+1) SME can not recognize risks and because of their uncertainty miss possible potentials of a collaboration in open innovation projects. 
+
+2) SME do not consider risks and because of negative surprisings, their willingness shrinks to participate in open innovation projects. Further, they miss positive effects as well. Especially here, "dark sides" of innovations have to be faced in comparison to the use of that collaboration.
+
+Faced with this background, the "OpenDarknessTool" shall help SME to trade-off chances and risks of open innovation projects in specific situations, in general and as they need to. This includes organizational, judicial, process and knowledge relevant issues. In consequence, their assurance level and self-awareness in the collaboration with external parties and resources will rise. Further, concrete options for improvement empower SME to use positive effects of chances and avoid negative effects of risks such that their power to innovate successfully and efficiently is strengthened.
+
+# Features
+
+So far, the OpenDarknessTool provides the following:
+
+*    A first, fast look with help of testing account "Max Mustermann"
+*    Registration over OpenDarkness Community for free
+*    Unlimited creation and modification of project evaluations
+*    Methodological, systematical, guided processing of project evaluation
+*    Consideration of empirical proofed influence factors
+*    Saving as cloud service for empirical improvement of the community
+*    Company specific determination of proximity, formalization and risk tendency
+*    Project specific determination of chances, risks and derivation of optimization possibilities
+*    Project specific determination of chance improvement evaluations and risk improvement evaluations
+*    Project specific graphical visualization
+    +    (1 risk tendency, 1 cooperation type, 6 matrices, 6 benchmarking, 8 Ranking visualizations)
+*    Creation of rankings of project opening variations
+*    Open Project benchmarkings
+*    PDF export of evaluations, graphics and data
+*    Language support: German
+*    OS support: Mac, Windows
+*    Local Program Execution (no installation necessary)
+*    Frequently Asked Questions im tool description
+*    Community-Support
+*    Development as OpenSource-Project (GNU General Public Licence V3.0)
+
 # Installation
 
 First of all: We need to check a few things in advance!
@@ -87,3 +122,8 @@ Thanks for reading! ☺
  If you need some other questions to be answered, do not hesitate and contact us.
 
 Have fun!
+
+# Important Links
+
+* opendarkness.de
+* lswi.de
