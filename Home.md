@@ -7,7 +7,7 @@ Some developers might have them already, but here is a list of things you will n
 In the following, you can find dependencies and required software. Then, some help is given for the installation, and links to sites that’ll help to get through the installation process.
 During the installation process, you will have to ‘clone’ this repository into your directory, in order to be able to code.
 
-Dependencies:
+## Dependencies:
 Which “Python” do you need?
 •	Python 2.7 (NOT Python 3.??)  
 o	The code is written in Python 2.7. If you want to use 3.?? You’ll need to parse the code, though.
@@ -22,8 +22,8 @@ o	MySQL-Connector for Python
 •	Git
 o	Obviously ☺
 o	(Probably Git-Hub too)
-Installation instructions:
-Windows:
+## Installation instructions:
+### Windows:
 1.	Python:
 o	HTML resource: https://www.python.org/downloads/
 2.	Pip:
@@ -38,7 +38,7 @@ o	HTML resource (connector-python): https://dev.mysql.com/downloads/connector/py
 4.	Git:
 o	HTML resource: https://git-scm.com/downloads 
 •	Choose “Windows” below downloads and that’s it. Just install it and use Git-Bash to use the terminal for your git-work.
-Linux:
+### Linux:
 1.	Python:
 o	HTML resource: not need, comes with Linux already, use terminal for further operations:
 i.	Check Python installation (in terminal): $ python --version
@@ -54,7 +54,7 @@ i.	Just follow your installation routine, like the ‘APT’-repository: https:/
 o	HTML resource (connector-python): pip install mysql-connector
 4.	Git:
 o	HTML resource: https://git-scm.com/downloads 
-Mac: 
+### Mac: 
 1.	Python:
 o	HTML resource: http://python-guide-pt-br.readthedocs.io/en/latest/starting/install/osx/ 
 o	Just follow that awesome guide. Helped me a lot!
@@ -65,7 +65,7 @@ o	HTML resource (connector-python): http://www.dougsparling.org/python-install-m
 o	Just follow the descriptions. Easy!
 4.	Git:
 o	HTML resource: https://git-scm.com/downloads 
-The CODE:
+### The CODE:
 •	Git clone https://github.com/MarcusGrum/OpenDarkness-Tool.git
 
 Last but not least:
