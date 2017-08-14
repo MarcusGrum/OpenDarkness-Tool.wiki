@@ -9,64 +9,63 @@ During the installation process, you will have to ‘clone’ this repository in
 
 ## Dependencies:
 * Which “Python” do you need?
-    + •	Python 2.7 (NOT Python 3.??)  
-        - o	The code is written in Python 2.7. If you want to use 3.?? You’ll need to parse the code, though.
-        * o	‘pip’ should be install at the same time (included in newer versions of Python). You’ll need it to install some packages with the help of ‘pip’later.
+    + Python 2.7 (NOT Python 3.??)  
+        * 	The code is written in Python 2.7. If you want to use 3.?? You’ll need to parse the code, though.
+        * 	‘pip’ should be install at the same time (included in newer versions of Python). You’ll need it to install some packages with the help of ‘pip’later.
 Python-packages:
-        * o	Just use the requirements.txt to install all the needed stuff.
-        * o	Not A Must: Virtual Environment for Python for those who want to stay clean.
+        * 	Just use the requirements.txt to install all the needed stuff.
+        * 	Not A Must: Virtual Environment for Python for those who want to stay clean.
 * Which Software do you need in addition?
-•	MySQL
-o	MySQL 
-o	MySQL-Connector for Python
-•	Git
-o	Obviously ☺
-o	(Probably Git-Hub too)
+    +	MySQL
+        *	MySQL 
+        *	MySQL-Connector for Python
+    +	Git
+        *	Obviously ☺
+        *	(Probably Git-Hub too)
 ## Installation instructions:
 ### Windows:
 1.	Python:
-o	HTML resource: https://www.python.org/downloads/
+    +	HTML resource: https://www.python.org/downloads/
 2.	Pip:
-o	HTML resource: ☺  https://www.python.org/downloads/
-•	It already comes with the installation of any Python2 above 2.7.9.
-•	If you really want to use an older version of Python, here are the instructions given: https://pip.pypa.io/en/stable/installing/
-•	
+    +	HTML resource: ☺  https://www.python.org/downloads/
+        *	It already comes with the installation of any Python2 above 2.7.9.
+        *	If you really want to use an older version of Python, here are the instructions given: https://pip.pypa.io/en/stable/installing/	
 3.	MySQL:
-o	HTML resource (basic): https://dev.mysql.com/downloads/installer/
-o	HTML resource (connector-python): https://dev.mysql.com/downloads/connector/python/ 
-•	OR via pip in the command line: pip install mysql-connector 
+    +	HTML resource (basic): https://dev.mysql.com/downloads/installer/
+    +	HTML resource (connector-python): https://dev.mysql.com/downloads/connector/python/ 
+        *	OR via pip in the command line: pip install mysql-connector 
 4.	Git:
-o	HTML resource: https://git-scm.com/downloads 
-•	Choose “Windows” below downloads and that’s it. Just install it and use Git-Bash to use the terminal for your git-work.
+    +	HTML resource: https://git-scm.com/downloads 
+        *	Choose “Windows” below downloads and that’s it. Just install it and use Git-Bash to use the terminal for your git-work.
 ### Linux:
 1.	Python:
-o	HTML resource: not need, comes with Linux already, use terminal for further operations:
+    +	HTML resource: not need, comes with Linux already, use terminal for further operations:
 i.	Check Python installation (in terminal): $ python --version
 ii.	If it is above 2.7.9, you are good. Pip is already installed
 iii.	If you are below 2.7.9 you have to update to a newer version:
-•	Remove the old one: $ sudo apt-get remove python2.”your version in here”
-•	Install the new one: $ sudo apt-get install python2.7 
+        *	Remove the old one: $ sudo apt-get remove python2.”your version in here”
+        *	Install the new one: $ sudo apt-get install python2.7 
 2.	Pip:
-o	HTML resource: see 1. Python ☺
+    +	HTML resource: see 1. Python ☺
 3.	MySQL:
-o	HTML resource (basic): https://dev.mysql.com/doc/refman/5.7/en/linux-installation.html 
+    +	HTML resource (basic): https://dev.mysql.com/doc/refman/5.7/en/linux-installation.html 
 i.	Just follow your installation routine, like the ‘APT’-repository: https://dev.mysql.com/doc/mysql-apt-repo-quick-guide/en/ 
-o	HTML resource (connector-python): pip install mysql-connector
+    +	HTML resource (connector-python): pip install mysql-connector
 4.	Git:
-o	HTML resource: https://git-scm.com/downloads 
+    +	HTML resource: https://git-scm.com/downloads 
 ### Mac: 
 1.	Python:
-o	HTML resource: http://python-guide-pt-br.readthedocs.io/en/latest/starting/install/osx/ 
-o	Just follow that awesome guide. Helped me a lot!
+    +	HTML resource: http://python-guide-pt-br.readthedocs.io/en/latest/starting/install/osx/ 
+    +	Just follow that awesome guide. Helped me a lot!
 2.	Pip: Comes with the installation of Python over Homebrew, as explained above.
 3.	MySQL:
-o	HTML resource (basic): https://dev.mysql.com/downloads/mysql/5.1.html#macosx-dmg 
-o	HTML resource (connector-python): http://www.dougsparling.org/python-install-mysql-connector-mac-osx/ 
-o	Just follow the descriptions. Easy!
+    +	HTML resource (basic): https://dev.mysql.com/downloads/mysql/5.1.html#macosx-dmg 
+    +	HTML resource (connector-python): http://www.dougsparling.org/python-install-mysql-connector-mac-osx/ 
+    +	Just follow the descriptions. Easy!
 4.	Git:
-o	HTML resource: https://git-scm.com/downloads 
+    +	HTML resource: https://git-scm.com/downloads 
 ### The CODE:
-•	Git clone https://github.com/MarcusGrum/OpenDarkness-Tool.git
+    +	Git clone https://github.com/MarcusGrum/OpenDarkness-Tool.git
 
 * Last but not least:
 Use ‘pip’ to install all the requirements, hence packages, for your Python to be able to run the code and use it.
