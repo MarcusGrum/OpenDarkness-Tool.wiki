@@ -8,14 +8,14 @@ In the following, you can find dependencies and required software. Then, some he
 During the installation process, you will have to ‘clone’ this repository into your directory, in order to be able to code.
 
 ## Dependencies:
-Which “Python” do you need?
+* Which “Python” do you need?
 •	Python 2.7 (NOT Python 3.??)  
 o	The code is written in Python 2.7. If you want to use 3.?? You’ll need to parse the code, though.
 o	‘pip’ should be install at the same time (included in newer versions of Python). You’ll need it to install some packages with the help of ‘pip’later.
 Python-packages:
 o	Just use the requirements.txt to install all the needed stuff.
 o	Not A Must: Virtual Environment for Python for those who want to stay clean.
-Which Software do you need in addition?
+* Which Software do you need in addition?
 •	MySQL
 o	MySQL 
 o	MySQL-Connector for Python
@@ -68,17 +68,17 @@ o	HTML resource: https://git-scm.com/downloads
 ### The CODE:
 •	Git clone https://github.com/MarcusGrum/OpenDarkness-Tool.git
 
-Last but not least:
+* Last but not least:
 Use ‘pip’ to install all the requirements, hence packages, for your Python to be able to run the code and use it.
 Just execute the following command inside the terminal/command line:
 pip install -r requirements.txt
 
-What If I want to use a “virtual environment” for my code?
+* What If I want to use a “virtual environment” for my code?
 Well, then do it! You got almost all tools to be able to do that. You just need to install ‘virtual environment’ over ‘pip’ and then follow one of instructions given respectively for your operating system.
 HTML resource (one of many): 
 •	Installation: https://virtualenv.pypa.io/en/stable/installation/ 
 •	Use: https://virtualenv.pypa.io/en/stable/userguide/ 
-What if I want to make changes to the database?
+* What if I want to make changes to the database?
 Do so, but update the SQL-schema, please. So, everybody can follow. SQL-Power-Architect can be a great help.
 HTML resource: http://www.sqlpower.ca/page/architect 
 
